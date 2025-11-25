@@ -1,0 +1,8 @@
+{
+  "name": "SINAPPTRON PRIME",
+  "description": "A deterministic financial intelligence engine with 'Golden Cyberpunk' aesthetics. Features strict math kernels, Gemini 3 Pro 'Thinking' mode, Search Grounding, and Audio interfaces.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
